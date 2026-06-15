@@ -40,4 +40,6 @@ yarn-error.log*
 *.tsbuildinfo
 next-env.d.ts
 
-design_handoff_zartoon_portfolio*
+design_handoff_zartoon_portfolio*git remote add origin git@github.com:tedph-cyber/z4rt00n.git
+git branch -M main
+git push -u origin main
